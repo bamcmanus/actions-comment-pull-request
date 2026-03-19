@@ -8,7 +8,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
 
       - name: (BEFORE) Setup test cases
         run: echo '**Content of file referenced with absolute path**' > /tmp/foobar.txt
@@ -32,7 +32,7 @@ jobs:
           comment-tag: nrt-message-delete
           reactions: eyes
 
-      - name: Delete comment 
+      - name: Delete comment
         uses: ./
         with:
           comment-tag: nrt-message-delete
@@ -42,7 +42,7 @@ jobs:
         uses: ./
         with:
           message: |
-            This PR is being built... 
+            This PR is being built...
           comment-tag: nrt-message-delete-on-completion
           reactions: eyes
           mode: delete-on-completion
